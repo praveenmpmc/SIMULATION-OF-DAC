@@ -7,11 +7,13 @@
 ## SOFTWARE REQUIRED: LT-Spice
 
 
-
+### Circuit Diagram 
+<img width="601" height="328" alt="dac1" src="https://github.com/user-attachments/assets/5b9bff16-c99d-4909-811a-b36e6d7a479a" />
 
 
 
 ## SIMULATION OUTPUT:
+<img width="1400" height="363" alt="dca2" src="https://github.com/user-attachments/assets/77a3d386-da7f-4cd7-bccd-779ca61343df" />
 
 
 ## PROCEDURE:
